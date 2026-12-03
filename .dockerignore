@@ -1,0 +1,12 @@
+# Git and editor files
+.git
+.github
+.gitignore
+
+# Docker
+Dockerfile
+compose.yaml
+.dockerignore
+
+# Documentation
+README.md
